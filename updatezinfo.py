@@ -62,6 +62,8 @@ def main(metadata_file):
 
 if __name__ == "__main__":
     import argparse
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser()
     parser.add_argument('metadata', metavar='METADATA_FILE',
                         default=METADATA_FILE,
